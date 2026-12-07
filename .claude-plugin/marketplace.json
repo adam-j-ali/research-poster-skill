@@ -1,12 +1,13 @@
 {
   "name": "research-poster",
-  "owner": { "name": "adamjali" },
+  "owner": { "name": "Adam J Ali" },
+  "description": "A Claude Code skill that turns a PDF abstract into an editable scientific conference poster.",
   "plugins": [
     {
       "name": "research-poster",
       "source": "./",
       "description": "Turn a PDF abstract into a polished, fully-editable scientific conference poster with native editable charts and verified citations.",
-      "author": { "name": "adamjali" },
+      "author": { "name": "Adam J Ali" },
       "repository": "https://github.com/adam-j-ali/research-poster-skill",
       "license": "MIT",
       "keywords": ["poster","scientific-poster","research-poster","conference-poster","eposter","pptx","academic"]

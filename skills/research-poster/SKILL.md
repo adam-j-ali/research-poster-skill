@@ -226,6 +226,9 @@ marked recommended default, so an autonomous run just takes the defaults and sta
 - [ ] Every QR code decodes from the render to exactly its link; placeholders keep the file a DRAFT
 - [ ] House style matches the reference poster when one was provided
 - [ ] A separate copy was written; the user's finalized files were not touched; work is git-tracked
+- [ ] WCAG 2.1 AA: alt text on every chart, figure, logo and QR code, a document title and language,
+      text 4.5:1, chart series 3:1 and never told apart by colour alone, and PowerPoint's Check
+      Accessibility clean. A PowerPoint-on-Mac PDF is untagged, so the .pptx is the accessible copy, or say so.
 </success_criteria>
 
 <error_handling>
